@@ -8,19 +8,19 @@ The plugin will expose two map tools for performing redistricting operations. Bo
 
 The Interactive Redistricting Tool allows for instant feedback about the changes in population totals which will result from a potential redistricting operation. It is a live tool and requires no existing selection within a layer to operate. It is designed to allow possible redistricting operations to be tested before "locking in" these changes.
 
-Clicking the Interactive Redistricting Tool button will show a menu asking whether the tool should be modifying the General or Maori Electorate for the meshblocks.
+Clicking the Interactive Redistricting Tool button will show a menu asking whether the tool should be modifying the General or Maori Electorates for the meshblocks.
 
-image
+![Menu for Interactive Redistricting Tool](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/interactive_menu.png)
 
-When the tool is activated, the mouse cursor will change to a snapping tool, which snaps to current district boundaries. The cursor will only snap to boundaries between multiple districts (so single district boundaries, for example coastal boundaries, are not clickable).
+When the tool is activated, the mouse cursor will change to a snapping tool, which snaps to current district boundaries for the selected electorate type. The cursor will only snap to boundaries between multiple electorates (so single electorate boundaries, for example coastal boundaries, are not clickable).
 
-![Cursor snaps to current district boundaries](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/8c8468b6d73eafeb2f5e5d7b563067636e368b1c/documentation/ui_design/images/snapping.png)
+![Cursor snaps to current electorate boundaries](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/8c8468b6d73eafeb2f5e5d7b563067636e368b1c/documentation/ui_design/images/snapping.png)
 
-When activated, the tool can be used to either click on one of these current district boundaries, or within the area defined by a current district itself:
+When activated, the tool can be used to either click on one of these current electorate boundaries, or within the area defined by a current electorate itself:
 
 ![Clickable regions](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/8c8468b6d73eafeb2f5e5d7b563067636e368b1c/documentation/ui_design/images/clickable.png)
 
-When a district or district boundary is clicked, an overlay appears over the map which displays the current populations of the districts, for each district type. For performance, these population totals will be based off the estimated offline populations and will not trigger a population request from the Statistics NZ API. 
+When a electorate or electorate boundary is clicked, an overlay appears over the map which displays the current populations of the electorate. For performance, these population totals will be based off the estimated offline populations and will not trigger a population request from the Statistics NZ API. 
 
 ![Estimated count overlay](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/8c8468b6d73eafeb2f5e5d7b563067636e368b1c/documentation/ui_design/images/estimated_count_overlay.png)
 
