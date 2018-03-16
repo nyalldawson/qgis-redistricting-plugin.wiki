@@ -50,11 +50,11 @@ The Redistrict Selected Meshblocks tool will only be enabled when a selection ex
 
 After clicking the tool button, the user is prompted whether they want to reassign the General Electorate or Maori Electorate for the selected meshblocks. 
 
-image
+![Menu choice](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/assign_selected.png)
 
-The user is then given a selection of available electorate districts to reassign the selection to:
+The user is then given a selection of available electorate districts to reassign the selection to. The dialog lists all available electorates, and includes a search widget for filtering the list:
 
-image
+![Select electorate dialog](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/select_electorate.png)
 
 After accepting a new district, the new district assignment will be pushed into the layer's edit buffer. The changes can be undone and redone until they are committed to the layer permanently.
 
