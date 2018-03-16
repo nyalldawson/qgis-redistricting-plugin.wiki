@@ -8,6 +8,8 @@ The plugin will expose two map tools for performing redistricting operations. Bo
 
 The Interactive Redistricting Tool allows for instant feedback about the changes in population totals which will result from a potential redistricting operation. It is a live tool and requires no existing selection within a layer to operate. It is designed to allow possible redistricting operations to be tested before "locking in" these changes.
 
+The tool is ONLY active when the meshblock layer is in edit mode, and changes made by the tool are pushed to into the undo buffer. All operations can be undone and redone up until the changes are committed to the layer.
+
 Clicking the Interactive Redistricting Tool button will show a menu asking whether the tool should be modifying the General or Maori Electorates for the meshblocks.
 
 ![Menu for Interactive Redistricting Tool](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/interactive_menu.png)
@@ -42,10 +44,18 @@ The tool operates in the standard "click-click" mode utilised by map tools withi
 
 ### Redistrict Selected Meshblocks
 
-- Only available when a selection is made in meshblock layer
-- 
+The Redistrict Selected Meshblock tool is a non-interactive redistricting tool, which operates on the currently selected meshblocks only. It is designed to be used alongside the standard QGIS feature selection tools, such as the Select by Rectangle, Select by Value and Select by Expression tools. This allows users to select affected meshblocks using complex criteria, such as selecting by meshblock attributes or spatial relationships, and then redistrict the selection.
 
+The Redistrict Selected Meshblocks tool will only be enabled when a selection exists in the meshblock layer. Additionally, the tool is ONLY active when the meshblock layer is in edit mode, and changes made by the tool are pushed to into the undo buffer. All operations can be undone and redone up until the changes are committed to the layer.
 
+After clicking the tool button, the user is prompted whether they want to reassign the General Electorate or Maori Electorate for the selected meshblocks. 
 
-** We only re-dissolve newly changed meshblocks!!
+image
+
+The user is then given a selection of available electorate districts to reassign the selection to:
+
+image
+
+After accepting a new district, the new district assignment will be pushed into the layer's edit buffer. The changes can be undone and redone until they are committed to the layer permanently.
+
 
