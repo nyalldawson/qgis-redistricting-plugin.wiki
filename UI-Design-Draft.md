@@ -32,7 +32,9 @@ As the mouse is moved over adjoining meshblocks, these meshblocks are temporaril
 
 - If the operation was triggered by clicking a border between two districts, then the meshblocks will be assigned based on the direction of the cursor movement:
 
+![Moving cursor up](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/8c8468b6d73eafeb2f5e5d7b563067636e368b1c/documentation/ui_design/images/district_border1.png)
 
+![Moving cursor down](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/8c8468b6d73eafeb2f5e5d7b563067636e368b1c/documentation/ui_design/images/district_border2.png)
 
 As the cursor is moved over meshblocks and they are temporarily re-assigned, the map overlay with estimated population counts is immediately updated, showing the new estimated populations of the affected districts.
 
