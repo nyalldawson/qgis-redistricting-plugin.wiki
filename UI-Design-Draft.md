@@ -86,4 +86,12 @@ The user is then given a selection of available electorate districts to reassign
 
 After accepting a new district, the new district assignment will be pushed into the layer's edit buffer. The changes can be undone and redone until they are committed to the layer permanently.
 
+## Electorate Statistics Tool
+
+The Electorate Statistics Tool is an interactive map tool available via the Redistricting Toolbar. 
+
+![Electorate Statistics Tool](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/electorate_statistics_tool.png)
+
+When activated, the tool allows the user to click within a district or meshblock within the map. After a click occurs, the statistics for the clicked electorate districts are shown within the Redistricting Dock. More details about the dock functions and display are included later in this document.
+
 
