@@ -12,8 +12,17 @@ When the tool is activated, the mouse cursor will change to a snapping tool, whi
 
 ![Cursor snaps to current district boundaries](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/snapping.png)
 
-When activated, the tool can be used to either click on one of these current district boundaries, or within the area defined by a current district itself. When a district or district boundary is clicked, an overlay appears over the map which displays the current populations of the districts, for each district type. For performance, these population totals will be based off the estimated offline populations and will not trigger a population request from the Statistics NZ API. 
+When activated, the tool can be used to either click on one of these current district boundaries, or within the area defined by a current district itself:
 
+![Clickable regions](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/clickable.png)
+
+When a district or district boundary is clicked, an overlay appears over the map which displays the current populations of the districts, for each district type. For performance, these population totals will be based off the estimated offline populations and will not trigger a population request from the Statistics NZ API. 
+
+
+
+
+
+image
 
 
 
