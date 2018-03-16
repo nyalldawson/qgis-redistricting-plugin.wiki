@@ -16,7 +16,13 @@ When activated, the tool can be used to either click on one of these current dis
 
 
 
-As the mouse is moved over adjoining meshblocks, these are temporarily re-assigned to one of the clicked boundary districts (work out which district we are assigning to by checking which one 'flips' the meshblock the mouse has just moved over). The overlay with (offline) population counts is immediately updated, showing the new estimated populations of the districts.
+
+As the mouse is moved over adjoining meshblocks, these meshblocks are temporarily re-assigned to a new meshblock. The logic used to assign the new meshblock is:
+
+- If the operation was triggered by clicking a single district, then the meshblocks will be assigned to the clicked district.
+- If the operation was triggered by clicking a border between two districts, then the meshblocks will be assigned based on the direction of the cursor movement. (image)
+
+As the cursor is moved over meshblocks and they are temporarily re-assigned, the map overlay with estimated population counts is immediately updated, showing the new estimated populations of the affected districts.
 
 The tool operates in the standard "click-click" mode utilised by map tools within QGIS 3.0, where the first left mouse click starts the editing operation for the tool, and a second left-mouse click is required to "lock in" the changes. Clicking the right mouse button, or pressing the ESC key, cancels the operation without making any changes. A left-click will 'accept' this change (pushing the new district assignments into the layer edit buffer).
 
