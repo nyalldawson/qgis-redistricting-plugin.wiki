@@ -106,3 +106,17 @@ The Theme Switcher allows users to control the appearance of the main Map View, 
 
 Clicking one of the available themes will change the map display in the main window to match the selected theme.
 
+## New Themed Map View
+
+The last action available in the Redistricting Toolbar is the New Themed Map View action.
+
+![New Themed Map View Action](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/new_themed_map_view.png)
+
+Like the Map Theme Switcher, this option allows users to visualise the electorate districts via different map themes. Clicking the button shows the same options as are available through the Map Theme Switcher, but selecting any of these options opens a brand new map window showing the selected theme:
+
+![New Map View](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/new_map_view.png)
+
+This window is independent from the main map view and can show a different theme (for example, Maori electorates vs General electorates shown in the main view). Additionally, the window can be freely moved or placed anywhere in the QGIS interface, or dragged outside of the window and placed on a secondary monitor.
+
+There is no limit on the number of combination of new map views which can be created by users.
+
