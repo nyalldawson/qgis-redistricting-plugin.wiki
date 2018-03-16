@@ -6,16 +6,19 @@ The plugin will expose two map tools for performing redistricting operations. Bo
 
 ### Interactive Redistricting Tool:
 
-On activation, cursor starts snapping to current district boundaries.
-Cursor will only snap to boundaries where there is multiple districts (so e.g. coastal boundaries are not clickable)
+The Interactive Redistricting Tool allows for instant feedback about the changes in population totals which will result from a potential redistricting operation. It is a live tool and requires no existing selection within a layer to operate. It is designed to allow possible redistricting operations to be tested before "locking in" these changes.
 
-Also can click on meshblock itself? (Depends -- we'd have to check if meshblock is an 'edge' of a district -- may be too expensive to check interactively)
+When the tool is activated, the mouse cursor will change to a snapping tool, which snaps to current district boundaries. The cursor will only snap to boundaries between multiple districts (so single district boundaries, for example coastal boundaries, are not clickable).
 
-When clicked, an overlay appears showing the current (offline) populations of the districts, for each district type.
+![Cursor snaps to current district boundaries](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/snapping.png)
+
+When activated, the tool can be used to either click on one of these current district boundaries, or within the area defined by a current district itself. When a district or district boundary is clicked, an overlay appears over the map which displays the current populations of the districts, for each district type. For performance, these population totals will be based off the estimated offline populations and will not trigger a population request from the Statistics NZ API. 
+
+
 
 As the mouse is moved over adjoining meshblocks, these are temporarily re-assigned to one of the clicked boundary districts (work out which district we are assigning to by checking which one 'flips' the meshblock the mouse has just moved over). The overlay with (offline) population counts is immediately updated, showing the new estimated populations of the districts.
 
-A left-click will 'accept' this change (into the layer edit buffer). A right click or 'escape' will cancel the change.
+The tool operates in the standard "click-click" mode utilised by map tools within QGIS 3.0, where the first left mouse click starts the editing operation for the tool, and a second left-mouse click is required to "lock in" the changes. Clicking the right mouse button, or pressing the ESC key, cancels the operation without making any changes. A left-click will 'accept' this change (pushing the new district assignments into the layer edit buffer).
 
 ### Redistrict Selected Meshblocks
 
