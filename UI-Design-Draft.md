@@ -1,3 +1,31 @@
+# LINZ Redistricting Plugin - User Interface Design
+
+## UI Components
+
+When activated, the LINZ Redistricting Plugin will add a number of new components to the QGIS window:
+
+![UI Components](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/ui_components.png)
+
+### Redistricting Toolbar
+
+The Redistricting Toolbar is a floating toolbar containing map tools and map theme controls, for use during a redistricting operation. It contains tools which are frequently used while redistricting.
+
+![Toolbar Components](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/toolbar_components.png)
+
+### Map View
+
+The main map view is an interactive display of the current meshblock electorate assignments, and is where interaction with the electorates and meshblocks occurs. The map view can be modified by displaying different map "themes", e.g. to visual electorate changes, non-compliant electorates, etc.
+
+### Redistricting Dock
+
+The Redistricting Dock is initially shown in the right of the window (although it can be freely moved and "undocked" from the main QGIS window, e.g. to allow display on a secondary monitor). It contains a display showing redistricting statistics and other feedback.
+
+### Redistricting Dock Options Toolbar
+
+The Redistricting Dock Options Toolbar is shown at the top of the Redistricting Dock, and it contains actions for the less-frequently used operations for the plugin. 
+
+![Dock Toolbar Components](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/dock_toolbar_components.png)
+
 ## Redistricting tools
 
 The plugin will expose two map tools for performing redistricting operations. Both tools will be available through the floating redistricting toolbar:
