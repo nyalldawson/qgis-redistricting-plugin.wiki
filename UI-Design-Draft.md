@@ -106,7 +106,3 @@ The Theme Switcher allows users to control the appearance of the main Map View, 
 
 Clicking one of the available themes will change the map display in the main window to match the selected theme.
 
-
-
-
-
