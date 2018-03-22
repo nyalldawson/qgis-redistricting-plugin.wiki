@@ -348,7 +348,7 @@ The `View Log` action opens a dialog showing a user interaction log window (refs
 - Date/Time of the change
 - Name of the user performing the operation (obtained automatically from current user logon name)
 - What change was made i.e. From and To electorates
-- The unique version ID of the meshblock table the change was applied to (see [Update Meshblock Table](#update-meshblock-table))
+- The unique version ID of the meshblock table the change was applied to (see [Update Meshblock Table](#update-meshblock-table-b4-f16))
 
 ## Plugin Documentation
 
