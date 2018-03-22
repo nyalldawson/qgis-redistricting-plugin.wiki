@@ -147,9 +147,14 @@ There is no limit on the number of combination of new map views which can be cre
 
 
 
+
+
+
 # Redistricting Dock Options Toolbar
 
 The Redistricting Dock Options Toolbar is shown at the top of the Redistricting Dock, and it contains actions for the less-frequently used operations for the plugin.
+
+![Dock Toolbar Components](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/dock_toolbar_components.png)
 
 ## Scenario Control (B2)
 
@@ -204,3 +209,7 @@ The `Validate Districts` action allows users to run contiguity and sense checks 
 The validation results are shown as a table, displaying any electorates which failed the validation criteria. The electorate name and reason for failure are shown, along with a button to zoom the map view to the electorate.
 
 
+
+## Plugin Documentation
+
+The `Plugin Documentation` action opens the application's User Documentation in a web browser window (refs B7).
