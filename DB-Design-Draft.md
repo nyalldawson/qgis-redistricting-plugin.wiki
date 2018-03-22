@@ -13,13 +13,36 @@ Contains mesh block boundaries and various statistics and properties of these me
 | estimated_pop_general | int | Offline general population | | | Offline rough general population of mesh block
 | estimated_pop_maori | int | Offline Maori population | | | Offline rough Maori population of mesh block
 | offshore | boolean |  | T/F | | True if mesh block is an offshore mesh block
-| current_general_code | int | General Electorate Code | | | Currently assigned General Electorate
-| current_maori_code | int | Maori Electorate Code | | | Currently assigned Maori Electorate
+
+
+## scenarios
+
+Stores general information relating to districting scenarios.
+
+| Column name   | Type          |  Descriptive name | Valid Values | Index | Description
+| ------------- | ------------- | ----------------- | ------------ | ----- | ----------
+| scenario_id     | string(20)  | Scenario ID |              | PK    | Unique scenario ID
+| name     | string(50)  | Scenario Name |              | Unique  | Unique, descriptive name of scenario
+| created | datetime | Created Date/Time |              |         | Timestamp from when scenario was created
+| created_by | string(30) | Created by |                |         | Username for user who created the scenario
+
+## meshblock_scenarios
+
+Links meshblocks to assigned electorates. Assignment is based on scenarios, where a single meshblock will appear only once per scenario in this table.
+
+| Column name   | Type          |  Descriptive name | Valid Values | Index | Description
+| ------------- | ------------- | ----------------- | ------------ | ----- | ----------
+| mb_scenario_id | int | Unique ID |  | PK | 
+| scenario_id     | string(20)  | Scenario ID |              |   Y  | Linked scenario ID
+| meshblock_id | string(20) | Mesh Block code |  | Y | Linked meshblock ID code
+| general_code | int | General Electorate Code | | | Currently assigned General Electorate to meshblock for scenario
+| maori_code | int | Maori Electorate Code | | | Currently assigned Maori Electorate to meshblock for scenario
+
 
 
 ## electorates
 
-Contains available General and Maori electorates. This is a spatial table, containing MultiPolygon features in EPSG:2193. Geometries are built from dissolved mesh block boundaries.
+Contains available General and Maori electorates. This is a spatial table, containing MultiPolygon features in EPSG:2193. Geometries and populations are built from dissolved mesh block boundaries and are updated when the scenario changes or meshblocks are redistricted.
 
 | Column name   | Type          |  Descriptive name | Valid Values | Index | Description
 | ------------- | ------------- | ----------------- | ------------ | ----- | ----------
@@ -29,6 +52,7 @@ Contains available General and Maori electorates. This is a spatial table, conta
 | code | string(4) | Electorate code |  | | Code for electorate, e.g. '0302'
 | name | string(50) | Electorate name |  | | Name of electorate
 | quota | int | Population quota | | | Target population for electorate
+| scenario | string(20) | Current scenario | | | Contains the current scenario from which the populations and boundary were calculated
 | estimated_pop | int | Estimated population | | | Estimated (offline) population based on rough mesh block populations
 | stats_nz_pop | int | Statistics NZ population | | | Population obtained from Statistics NZ API, or NULL if not available
 | stats_nz_pop_20 | int | Projected population 2020 | | | Projected population as of 2020 obtained from Statistics NZ API, or NULL if not available
