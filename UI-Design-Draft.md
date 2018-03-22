@@ -12,7 +12,13 @@
     + [Redistrict Selected Meshblocks](#redistrict-selected-meshblocks)
   * [Electorate Statistics Tool](#electorate-statistics-tool)
   * [Map Themes Switcher (B5, F5)](#map-themes-switcher--b5--f5-)
+    + [Population Display in Map Themes (B8, F4)](#population-display-in-map-themes--b8--f4-)
   * [New Themed Map View (B5, F2, F5)](#new-themed-map-view--b5--f2--f5-)
+- [Layer Control and Legend](#layer-control-and-legend)
+- [Redistricting Dock](#redistricting-dock-1)
+  * [Statistics Display](#statistics-display)
+    + [Electorate Summary](#electorate-summary)
+    + [Interaction with Statistics NZ](#interaction-with-statistics-nz)
 - [Redistricting Dock Options Toolbar](#redistricting-dock-options-toolbar-1)
   * [Scenario Control (B2)](#scenario-control--b2-)
     + [Switch to Existing Scenario](#switch-to-existing-scenario)
@@ -20,8 +26,22 @@
     + [Import Scenario from Database (B15)](#import-scenario-from-database--b15-)
   * [Validate Districts (F14)](#validate-districts--f14-)
   * [Plugin Options](#plugin-options)
-    + [Create New Electorate](#create-new-electorate)
+    + [Create New Electorate (B10)](#create-new-electorate--b10-)
+    + [Database Menu](#database-menu)
+      - [Export Database](#export-database)
+      - [Import Master Database](#import-master-database)
+    + [Update Meshblock Table (B4, F16)](#update-meshblock-table--b4--f16-)
+    + [Export Districts](#export-districts)
+    + [View Log](#view-log)
   * [Plugin Documentation](#plugin-documentation)
+
+# About
+
+This document details the UI Design for the LINZ Redistricting QGIS Plugin.
+
+## Document Version
+
+- Current: 1.0.0 (2018-03-22)
 
 # Links
 
