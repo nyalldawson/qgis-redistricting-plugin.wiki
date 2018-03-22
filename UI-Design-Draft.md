@@ -173,11 +173,11 @@ These statistics include the current scenario, meshblocks currently assigned to 
 
 ### Interaction with Statistics NZ
 
-The dock statistics window includes a link to request the population counts from Statistics NZ, using the secure API. Clicking this link will trigger a request to the Statistics NZ for accurate population counts. The request occurs in the background, without blocking interaction with the application. Whilst the request is occurring, the population counts will temporarily show an 'updating' notice:
+The dock statistics window includes a link to request the population counts from Statistics NZ, using the secure API. Clicking this link will trigger a request to the Statistics NZ for accurate population counts (refs F3). The request occurs in the background, without blocking interaction with the application. Whilst the request is occurring, the population counts will temporarily show an 'updating' notice:
 
 ![Updating Population](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/updating.png)
 
-After the request completes, the accurate population count and projected populations will be displayed, alongside their variance from the quota:
+After the request completes, the accurate population count and projected populations will be displayed, alongside their variance from the quota (refs B3):
 
 ![Population Updated](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/updated.png)
 
