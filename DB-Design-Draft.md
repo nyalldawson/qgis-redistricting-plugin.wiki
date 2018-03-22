@@ -46,7 +46,7 @@ Contains available General and Maori electorates. This is a spatial table, conta
 
 | Column name   | Type          |  Descriptive name | Valid Values | Index | Description
 | ------------- | ------------- | ----------------- | ------------ | ----- | ----------
-| district_id     | int    | District ID   |              | PK    | Unique district ID
+| electorate_id     | int    | Electorate ID   |              | PK    | Unique electorate ID
 | geometry      | geometry(MultiPolygon, 2193)  | Electorate boundary |  | Spatial | Current dissolved boundary of assigned mesh blocks
 | type | string(1) | Electorate type | G/M  | Y | Contains 'G' for General electorates, 'M' for Maori electorates
 | code | string(4) | Electorate code |  | | Code for electorate, e.g. '0302'
@@ -72,5 +72,18 @@ Contains archived mesh block boundaries. This is a spatial table, containing Mul
 | version     | string(50)    | Version code   |              |     | Meshblock version ID. This is equal for all meshblocks from the same version of the meshblock table
 | geometry      | geometry(MultiPolygon, 2193)  | Mesh Block boundary |  |  | Boundary of mesh block stored as it was when the version of the mesh block table was archived
 
+## user_log
 
+Contains a log of the history of user interactions with the meshblock districts. 
 
+| Column name   | Type          |  Descriptive name | Valid Values | Index | Description
+| ------------- | ------------- | ----------------- | ------------ | ----- | ----------
+| log_id    | int    | Log row ID   |              | PK    | 
+| timestamp     | datetime    |   |              |     | Timestamp of change
+| username | string(30) |  | | | Name of user who performed change
+| meshblock_version | string(50) |  | | | Meshblock version ID which the change was based on
+| scenario | string(20) |  | | | Scenario in which the change was made
+| meshblock_id     | string(20)    | Mesh Block Code   |              |     | ID of mesh block changed, e.g. MB 0847800
+| type | string(1) | Electorate type | G/M  |   | Contains 'G' for General electorate changes, 'M' for Maori electorate changes
+| from | int| 'From' electorate |   |   | Electorate assigned prior to the change
+| to | int| 'To' electorate |   |   | Electorate assigned after the change
