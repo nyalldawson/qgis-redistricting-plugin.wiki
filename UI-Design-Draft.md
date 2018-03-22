@@ -121,7 +121,7 @@ The Electorate Statistics Tool is an interactive map tool available via the Redi
 
 ![Electorate Statistics Tool](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/electorate_statistics_tool.png)
 
-When activated, the tool allows the user to click within a district or meshblock within the map. After a click occurs, the statistics for the clicked electorate districts are shown within the Redistricting Dock. More details about the dock functions and display are included in the [Redistricting Dock](#redistricting_dock) section.
+When activated, the tool allows the user to click within a district or meshblock within the map. After a click occurs, the statistics for the clicked electorate districts are shown within the Redistricting Dock. More details about the dock functions and display are included in the [Redistricting Dock](#redistricting_dock-1) section.
 
 ## Map Themes Switcher (B5, F5)
 
