@@ -47,7 +47,7 @@ The plugin will expose two map tools for performing redistricting operations. Bo
 
 ![Toolbar icons for redistricting tools](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/tools.png)
 
-### Interactive Redistricting Tool:
+### Interactive Redistricting Tool
 
 The Interactive Redistricting Tool allows for instant feedback about the changes in population totals which will result from a potential redistricting operation. It is a live tool and requires no existing selection within a layer to operate. It is designed to allow possible redistricting operations to be tested before "locking in" these changes.
 
