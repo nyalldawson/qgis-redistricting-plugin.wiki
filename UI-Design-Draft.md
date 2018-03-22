@@ -166,6 +166,10 @@ This window is independent from the main map view and can show a different theme
 
 There is no limit on the number of combination of new map views which can be created by users. New map views created in QGIS can also have independent extent and zoom from the main window, or optionally they can be set to "synchronize" their view and scale with the main map view.
 
+# Layer Control and Legend
+
+The standard QGIS layer control and map legend will be shown by the application. This allows users to interact with the map display, including switching on and off map layers (refs F7), and adding other contextual layers as required (refs F9). Additionally, the layer control includes an embedded map legend allowing identification of symbology used within the map view (refs F8). 
+
 # Redistricting Dock
 
 The `Redistricting Dock` contains a display showing redistricting statistics and other user feedback. It is normally shown docked on the right side of the application window, but can be freely moved and 'undocked', e.g. to allow placement on a secondary monitor if desired.
