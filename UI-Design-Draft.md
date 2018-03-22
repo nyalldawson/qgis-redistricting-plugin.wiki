@@ -164,7 +164,15 @@ Selecting the "Switch to Existing Scenario" action opens a dialog showing all av
 
 If the user selects a scenario and clicks OK, the selected scenario will be loaded from the database and made the current scenario for the session. The Map View will update accordingly to reflect the district assignments from the selected scenario.
 
+The active scenario is remembered between sessions, so re-launching the redistricting application will cause the last used scenario to become the active scenario.
+
 ### Branch to New Scenario
+
+The `Branch to New Scenario` action allows users to create a brand new scenario. On selecting the action, the user will be presented with a dialog prompting them for a unique name for the new scenario:
+
+![Branch Scenario Dialog](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/new_scenario_name.png)
+
+If the user accepts this dialog, then the current scenario will be copied into a new scenario with the specified name. The new scenario will become the active scenario for the session.
 
 ### Import Scenario from Database (B15)
 
