@@ -101,6 +101,8 @@ The tool operates in the standard "click-click" mode utilised by map tools withi
 
 If any of the affected districts had population counts and projected populations obtained from Statistics NZ stored within the local redistricting database, these counts will be cleared and only the estimated offline populations will be available for these districts until an updated population count is requested (see [Interaction with Statistics NZ](#interaction-with-statistics-nz)).
 
+All user redistricting operations are automatically logged (see [View Log](#view-log), refs B12). 
+
 ### Redistrict Selected Meshblocks
 
 The Redistrict Selected Meshblock tool is a non-interactive redistricting tool, which operates on the currently selected meshblocks only. It is designed to be used alongside the standard QGIS feature selection tools, such as the Select by Rectangle, Select by Value and Select by Expression tools. This allows users to select affected meshblocks using complex criteria, such as selecting by meshblock attributes or spatial relationships, and then redistrict the selection.
@@ -118,6 +120,8 @@ The user is then given a selection of available electorate districts to reassign
 After accepting a new district, the new district assignment will be pushed into the layer's edit buffer. The changes can be undone and redone until they are committed to the layer permanently.
 
 If any of the affected districts had population counts and projected populations obtained from Statistics NZ stored within the local redistricting database, these counts will be cleared and only the estimated offline populations will be available for these districts until an updated population count is requested (see [Interaction with Statistics NZ](#interaction-with-statistics-nz)).
+
+All user redistricting operations are automatically logged (see [View Log](#view-log), refs B12). 
 
 ## Electorate Statistics Tool
 
@@ -242,7 +246,7 @@ If the user selects a scenario to import, they will then be prompted for a name 
 
 Upon accepting this dialog, the scenario will be imported into the user's redistricting database. Unlike the `Branch to New Scenario` action, the user's current scenario will NOT be changed, and the user must manually select `Switch to Existing Scenario` to switch to the newly imported scenario.
 
-_**OPEN QUESTION: How should we treat the log here? Should all logged operations for the select scenario also be imported?**_
+_**OPEN QUESTION: How should we treat the log here? Should all logged operations for the selected scenario also be imported?**_
 
 ## Validate Districts (F14)
 
@@ -257,6 +261,8 @@ The validation results are shown as a table, displaying any electorates which fa
 ## Plugin Options
 
 The `Plugin Options` action displays a drop-down menu showing infrequently used application actions.
+
+![Plugin Options Menu](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/dock_menu.png)
 
 ### Create New Electorate (B10)
 
@@ -295,9 +301,19 @@ The `Import Master Database` action is used to completely replace the user's cur
 
 The `Export Districts` action will allow users to create a dissolved copy of the current electorate districts (refs F6, F15). Selecting this action will trigger a file save dialog prompting the user to select a file location for the exported districts.
 
-Upon acceptance, the application will spatially dissolve both the General Electorates and Maori Electorates. A geopackage database will be created containing spatial tables of these electorates, and a separate table detailing districts assigned to each meshblock.
+Upon acceptance, the application will spatially dissolve both the General Electorates and Maori Electorates. A geopackage database will be created containing spatial tables of these electorates, and a separate table detailing districts assigned to each meshblock. Additionally the user event log will also be included as a non-spatial table (see [View Log](#view-log)).
 
 The export process will occur in a background task to allow users to continue using the application while the export is performed.
+
+### View Log
+
+The `View Log` action opens a dialog showing a user interaction log window (refs B12, F15). The log will show:
+
+- The scenario the operation applies to
+- Date/Time of the change
+- Name of the user performing the operation (obtained automatically from current user logon name)
+- What change was made i.e. From and To electorates
+- The version of the meshblock table the change was applied to
 
 ## Plugin Documentation
 
