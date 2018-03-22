@@ -7,12 +7,17 @@
     + [Redistricting Dock](#redistricting-dock)
     + [Redistricting Dock Options Toolbar](#redistricting-dock-options-toolbar)
 - [Redistricting toolbar](#redistricting-toolbar)
-  * [Redistricting tools](#redistricting-tools)
+  * [Redistricting tools (B1)](#redistricting-tools--b1-)
     + [Interactive Redistricting Tool](#interactive-redistricting-tool)
     + [Redistrict Selected Meshblocks](#redistrict-selected-meshblocks)
   * [Electorate Statistics Tool](#electorate-statistics-tool)
   * [Map Themes Switcher](#map-themes-switcher)
   * [New Themed Map View](#new-themed-map-view)
+- [Redistricting Dock Options Toolbar](#redistricting-dock-options-toolbar-1)
+  * [Scenario Control (B2)](#scenario-control--b2-)
+    + [Switch to Existing Scenario](#switch-to-existing-scenario)
+    + [Branch to New Scenario](#branch-to-new-scenario)
+    + [Import Scenario from Database (B15)](#import-scenario-from-database--b15-)
 
 # Links
 
