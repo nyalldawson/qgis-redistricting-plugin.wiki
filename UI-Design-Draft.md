@@ -1,5 +1,16 @@
 # LINZ Redistricting Plugin - User Interface Design
 
+* [UI Components](#ui-components)
+    + [Redistricting Toolbar](#redistricting-toolbar)
+    + [Map View](#map-view)
+    + [Redistricting Dock](#redistricting-dock)
+    + [Redistricting Dock Options Toolbar](#redistricting-dock-options-toolbar)
+  * [Redistricting tools](#redistricting-tools)
+    + [Interactive Redistricting Tool:](#interactive-redistricting-tool-)
+    + [Redistrict Selected Meshblocks](#redistrict-selected-meshblocks)
+  * [Electorate Statistics Tool](#electorate-statistics-tool)
+  * [Map Themes Switcher](#map-themes-switcher)
+  * [New Themed Map View](#new-themed-map-view)
 ## Links
 
 - [Plugin requirements](https://github.com/linz/qgis-redistricting-plugin/wiki/Requirements)
