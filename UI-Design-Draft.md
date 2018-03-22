@@ -139,6 +139,15 @@ The Theme Switcher allows users to control the appearance of the main Map View, 
 
 Clicking one of the available themes will change the map display in the main window to match the selected theme.
 
+### Population Display in Map Themes (B8, F4)
+
+When either `Electorate` or `Invalid Districts` themes are selected, the map view will show labels over electorates indicating the electorate population.
+
+The label will take the general format of (note: exact format may be subject to change):
+
+- Population count. If an accurate Statistics NZ population is already available for the electorate, it will be shown (see [Interaction with Statistics NZ](#interaction-with-statistics-nz)). If no Statistics NZ population is available, instead the population based on the inaccurate offline meshblock populations will be shown. This will be indicated by a `*` suffix shown after the population (e.g. `56786*` for an inaccurate offline population, `58775` for an official Statistics NZ population count)
+- Quota and variance. The quota, and variance from the quota will also be shown, e.g. `Q: 57000, -2%`
+
 ## New Themed Map View (B5, F2, F5)
 
 The last action available in the Redistricting Toolbar is the New Themed Map View action.
