@@ -195,3 +195,12 @@ If the user selects a scenario to import, they will then be prompted for a name 
 
 Upon accepting this dialog, the scenario will be imported into the user's redistricting database. Unlike the `Branch to New Scenario` action, the user's current scenario will NOT be changed, and the user must manually select `Switch to Existing Scenario` to switch to the newly imported scenario.
 
+## Validate Districts (F14)
+
+The `Validate Districts` action allows users to run contiguity and sense checks on the current meshblock assignments. The validation occurs in a background task, allowing users to continue working with the application whilst the check is performed. Upon completion, the Redistricting Dock display will be updated to show the validation results:
+
+![Name from Imported Scenario](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/validation_result.png)
+
+The validation results are shown as a table, displaying any electorates which failed the validation criteria. The electorate name and reason for failure are shown, along with a button to zoom the map view to the electorate.
+
+
