@@ -35,3 +35,18 @@ Contains available General and Maori electorates. This is a spatial table, conta
 | stats_nz_pop_23 | int | Projected population 2023 | | | Projected population obtained as of 2023 from Statistics NZ API, or NULL if not available
 | invalid | boolean |  | T/F | | True if electorate has failed validation tests
 | invalid_reason | string(200) |  | | | String describing why electorate failed validation
+
+
+## meshblock_archive
+
+Contains archived mesh block boundaries. This is a spatial table, containing MultiPolygon features in EPSG:2193. It is used to store outdated mesh block boundaries after users import a new master mesh block boundary file into the database.
+
+| Column name   | Type          |  Descriptive name | Valid Values | Index | Description
+| ------------- | ------------- | ----------------- | ------------ | ----- | ----------
+| meshblock_archive_id     | int    | Mesh Block archive ID   |              | PK    | 
+| meshblock_id     | string(20)    | Mesh Block Code   |              |     | Unique mesh block ID, e.g. MB 0847800
+| version     | string(50)    | Version code   |              |     | Meshblock version ID. This is equal for all meshblocks from the same version of the meshblock table
+| geometry      | geometry(MultiPolygon, 2193)  | Mesh Block boundary |  |  | Boundary of mesh block stored as it was when the version of the mesh block table was archived
+
+
+
