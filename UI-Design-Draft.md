@@ -190,7 +190,7 @@ After the request completes, the accurate population count and projected populat
 
 ![Population Updated](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/updated.png)
 
-The Statistics NZ populations for the electorate will be stored within the redistricting database and used for population labels on the map.
+The Statistics NZ populations for the electorate will be stored within the redistricting database and used for population labels on the map (refs F13).
 
 # Redistricting Dock Options Toolbar
 
