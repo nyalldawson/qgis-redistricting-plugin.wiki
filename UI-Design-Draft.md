@@ -216,7 +216,7 @@ The validation results are shown as a table, displaying any electorates which fa
 
 The `Plugin Options` action displays a drop-down menu showing infrequently used application actions.
 
-### Create New Electorate
+### Create New Electorate (B10)
 
 The `Create New Electorate` menu allows for users to create a new electoral district. The menu contains options for creating a General Electorate or a Maori Electorate:
 
