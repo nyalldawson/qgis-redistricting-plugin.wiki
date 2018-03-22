@@ -242,6 +242,8 @@ If the user selects a scenario to import, they will then be prompted for a name 
 
 Upon accepting this dialog, the scenario will be imported into the user's redistricting database. Unlike the `Branch to New Scenario` action, the user's current scenario will NOT be changed, and the user must manually select `Switch to Existing Scenario` to switch to the newly imported scenario.
 
+_**OPEN QUESTION: How should we treat the log here? Should all logged operations for the select scenario also be imported?**_
+
 ## Validate Districts (F14)
 
 The `Validate Districts` action allows users to run contiguity and sense checks on the current meshblock assignments. The validation occurs in a background task, allowing users to continue working with the application whilst the check is performed. During the validation, accurate population counts will be requested from the Statistics NZ API for any electorates where an accurate population count is not currently available (see [Interaction with Statistics NZ](#interaction-with-statistics-nz)).
