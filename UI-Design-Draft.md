@@ -309,7 +309,7 @@ The `Database` menu contains actions relating to the redistricting database:
 
 #### Export Database
 
-The `Export Database` action allows users to export their current redistricting database to a file. This exported database can then be used to import scenarios on another workstation (see [Import Scenario from Database (B15)](#import-scenario-from-database--b15)), or to replace user's redistricting databases with this new 'master' database copy.
+The `Export Database` action allows users to export their current redistricting database to a file. This exported database can then be used to import scenarios on another workstation (see [Import Scenario from Database (B15)](#import-scenario-from-database-b15)), or to replace user's redistricting databases with this new 'master' database copy.
 
 Selecting `Export Database` gives the user a file save dialog allowing them to choose a filename for the exported database. 
 Upon selecting a filename the database export occurs in a background task, allowing users to continue interacting with the application while the export completes.
