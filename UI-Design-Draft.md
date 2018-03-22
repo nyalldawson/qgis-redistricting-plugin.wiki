@@ -297,7 +297,16 @@ The `Import Master Database` action is used to completely replace the user's cur
 
 ![Import Database Warning](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/import_database.png)
 
-### Export Districts
+### Update Meshblock Table (B4, F16)
+
+Triggering the `Update Meshblock Table` will prompt the user to select a new meshblock table to import. Importing a new meshblock table causes the following operations to occur:
+
+- All existing meshblocks are copied to a archive table within the redistricting database (alongside their unique meshblock version id)
+- A new unique version id is created for the new meshblock table.
+- The master meshblocks table in the redistricting database will be updated to reflect the new meshblocks
+- Electorate boundaries will be recalculated based on the new meshblocks, and ALL stored populations obtained from the Statistics NZ API will be cleared.
+- Logging operations will be stored using the new meshblock version id (see [View Log](#view-log)).
+
 ### Export Districts
 
 The `Export Districts` action will allow users to create a dissolved copy of the current electorate districts (refs F6, F15). Selecting this action will trigger a file save dialog prompting the user to select a file location for the exported districts.
@@ -314,7 +323,7 @@ The `View Log` action opens a dialog showing a user interaction log window (refs
 - Date/Time of the change
 - Name of the user performing the operation (obtained automatically from current user logon name)
 - What change was made i.e. From and To electorates
-- The version of the meshblock table the change was applied to
+- The unique version ID of the meshblock table the change was applied to (see [Update Meshblock Table](#update-meshblock-table))
 
 ## Plugin Documentation
 
