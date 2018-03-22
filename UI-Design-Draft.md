@@ -235,7 +235,9 @@ Upon accepting this dialog, the scenario will be imported into the user's redist
 
 ## Validate Districts (F14)
 
-The `Validate Districts` action allows users to run contiguity and sense checks on the current meshblock assignments. The validation occurs in a background task, allowing users to continue working with the application whilst the check is performed. Upon completion, the Redistricting Dock display will be updated to show the validation results:
+The `Validate Districts` action allows users to run contiguity and sense checks on the current meshblock assignments. The validation occurs in a background task, allowing users to continue working with the application whilst the check is performed. During the validation, accurate population counts will be requested from the Statistics NZ API for any electorates where an accurate population count is not currently available (see [Interaction with Statistics NZ](#interaction-with-statistics-nz)).
+
+Upon completion, the Redistricting Dock display will be updated to show the validation results:
 
 ![Name from Imported Scenario](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/validation_result.png)
 
