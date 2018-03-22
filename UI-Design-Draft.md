@@ -121,7 +121,7 @@ The Electorate Statistics Tool is an interactive map tool available via the Redi
 
 ![Electorate Statistics Tool](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/electorate_statistics_tool.png)
 
-When activated, the tool allows the user to click within a district or meshblock within the map. After a click occurs, the statistics for the clicked electorate districts are shown within the Redistricting Dock. More details about the dock functions and display are included later in this document.
+When activated, the tool allows the user to click within a district or meshblock within the map. After a click occurs, the statistics for the clicked electorate districts are shown within the Redistricting Dock. More details about the dock functions and display are included in the [Redistricting Dock](#redistricting_dock) section.
 
 ## Map Themes Switcher (B5, F5)
 
@@ -148,6 +148,8 @@ Like the Map Theme Switcher, this option allows users to visualise the electorat
 This window is independent from the main map view and can show a different theme (for example, Maori electorates vs General electorates shown in the main view). Additionally, the window can be freely moved or placed anywhere in the QGIS interface, or dragged outside of the window and placed on a secondary monitor.
 
 There is no limit on the number of combination of new map views which can be created by users. New map views created in QGIS can also have independent extent and zoom from the main window, or optionally they can be set to "synchronize" their view and scale with the main map view.
+
+# Redistricting Dock
 
 
 
