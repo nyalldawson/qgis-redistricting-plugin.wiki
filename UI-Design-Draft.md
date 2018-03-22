@@ -208,7 +208,21 @@ The `Validate Districts` action allows users to run contiguity and sense checks 
 
 The validation results are shown as a table, displaying any electorates which failed the validation criteria. The electorate name and reason for failure are shown, along with a button to zoom the map view to the electorate.
 
+## Plugin Options
 
+The `Plugin Options` action displays a drop-down menu showing infrequently used application actions.
+
+### Create New Electorate
+
+The `Create New Electorate` menu allows for users to create a new electoral district. The menu contains options for creating a General Electorate or a Maori Electorate:
+
+![Create New Electorate Menu](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/create_new_electorate.png)
+
+The user is then prompted to enter a name for the new electorate:
+
+![Name New Electorate](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/new_electorate.png)
+
+If a unique name is entered and the dialog accepted, the new electorate will be added to the redistricting database and will be available to assign to meshblocks via the `Redistrict Selected Meshblocks` tool.
 
 ## Plugin Documentation
 
