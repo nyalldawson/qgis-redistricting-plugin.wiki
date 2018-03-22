@@ -37,7 +37,7 @@ The Redistricting Toolbar is a floating toolbar containing map tools and map the
 
 ### Map View
 
-The main map view is an interactive display of the current meshblock electorate assignments, and is where interaction with the electorates and meshblocks occurs. The map view can be modified by displaying different map "themes", e.g. to visual electorate changes, non-compliant electorates, etc.
+The main map view is an interactive display of the current meshblock electorate assignments (F5), and is where interaction with the electorates and meshblocks occurs. The map view can be modified by displaying different map "themes", e.g. to visual electorate changes, non-compliant electorates, etc.
 
 ### Redistricting Dock
 
@@ -51,7 +51,7 @@ The Redistricting Dock Options Toolbar is shown at the top of the Redistricting 
 
 # Redistricting toolbar
 
-## Redistricting tools (B1)
+## Redistricting tools (B1, B5, F1)
 
 The plugin will expose two map tools for performing redistricting operations. Both tools will be available through the floating redistricting toolbar:
 
@@ -61,7 +61,7 @@ The plugin will expose two map tools for performing redistricting operations. Bo
 
 The Interactive Redistricting Tool allows for instant feedback about the changes in population totals which will result from a potential redistricting operation. It is a live tool and requires no existing selection within a layer to operate. It is designed to allow possible redistricting operations to be tested before "locking in" these changes.
 
-The tool is ONLY active when the meshblock layer is in edit mode, and changes made by the tool are pushed to into the undo buffer. All operations can be undone and redone up until the changes are committed to the layer.
+The tool is ONLY active when the meshblock layer is in edit mode, and changes made by the tool are pushed to into the undo buffer. All operations can be undone and redone up until the changes are committed to the layer (refs F11).
 
 Clicking the Interactive Redistricting Tool button will show a menu asking whether the tool should be modifying the General or Maori Electorates for the meshblocks.
 
@@ -91,7 +91,7 @@ As the mouse is moved over adjoining meshblocks, these meshblocks are temporaril
 
 ![Moving cursor down](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/district_border2.png)
 
-As the cursor is moved over meshblocks and they are temporarily re-assigned, the map overlay with estimated population counts is immediately updated, showing the new estimated populations of the affected districts.
+As the cursor is moved over meshblocks and they are temporarily re-assigned, the map overlay with estimated population counts is immediately updated, showing the new estimated populations of the affected districts (refs B8).
 
 The tool operates in the standard "click-click" mode utilised by map tools within QGIS 3.0, where the first left mouse click starts the editing operation for the tool, and a second left-mouse click is required to "lock in" the changes. Clicking the right mouse button, or pressing the ESC key, cancels the operation without making any changes. A left-click will 'accept' this change (pushing the new district assignments into the layer edit buffer).
 
@@ -99,7 +99,7 @@ The tool operates in the standard "click-click" mode utilised by map tools withi
 
 The Redistrict Selected Meshblock tool is a non-interactive redistricting tool, which operates on the currently selected meshblocks only. It is designed to be used alongside the standard QGIS feature selection tools, such as the Select by Rectangle, Select by Value and Select by Expression tools. This allows users to select affected meshblocks using complex criteria, such as selecting by meshblock attributes or spatial relationships, and then redistrict the selection.
 
-The Redistrict Selected Meshblocks tool will only be enabled when a selection exists in the meshblock layer. Additionally, the tool is ONLY active when the meshblock layer is in edit mode, and changes made by the tool are pushed to into the undo buffer. All operations can be undone and redone up until the changes are committed to the layer.
+The Redistrict Selected Meshblocks tool will only be enabled when a selection exists in the meshblock layer. Additionally, the tool is ONLY active when the meshblock layer is in edit mode, and changes made by the tool are pushed to into the undo buffer. All operations can be undone and redone up until the changes are committed to the layer (refs F11).
 
 After clicking the tool button, the user is prompted whether they want to reassign the General Electorate or Maori Electorate for the selected meshblocks. 
 
@@ -119,19 +119,19 @@ The Electorate Statistics Tool is an interactive map tool available via the Redi
 
 When activated, the tool allows the user to click within a district or meshblock within the map. After a click occurs, the statistics for the clicked electorate districts are shown within the Redistricting Dock. More details about the dock functions and display are included later in this document.
 
-## Map Themes Switcher
+## Map Themes Switcher (B5, F5)
 
 The Map Themes Switcher is available via the Redistricting Toolbar.
 
 ![Map Theme Switcher](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/map_theme_switcher.png)
 
-The Theme Switcher allows users to control the appearance of the main Map View, for example to switch between showing the current General or Maori electoral districts. When the switcher is clicked, a drop down menu will appear showing all available map themes:
+The Theme Switcher allows users to control the appearance of the main Map View, for example to switch between showing the current General or Maori electoral districts (refs B6). When the switcher is clicked, a drop down menu will appear showing all available map themes:
 
 ![Map Theme Switcher Menu](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/theme_switcher_menu.png)
 
 Clicking one of the available themes will change the map display in the main window to match the selected theme.
 
-## New Themed Map View
+## New Themed Map View (B5, F2, F5)
 
 The last action available in the Redistricting Toolbar is the New Themed Map View action.
 
