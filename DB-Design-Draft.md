@@ -1,8 +1,8 @@
+# Tables
 
 ## meshblocks 
 
-Contains mesh block boundaries and various statistics and properties of these mesh blocks. This is a spatial table, containing MultiPolygon features in EPSG:2193.
-
+Contains mesh block boundaries and various statistics and properties of these mesh blocks. This is a spatial table, containing MultiPolygon features in EPSG:2193. This table is generally read-only, and is only updated as a result of a user importing a new Mesh Block table from Statistic NZ.
 
 | Column name   | Type          |  Descriptive name | Valid Values | Index | Description
 | ------------- | ------------- | ----------------- | ------------ | ----- | ----------
@@ -14,21 +14,20 @@ Contains mesh block boundaries and various statistics and properties of these me
 | estimated_pop_maori | int | Offline Maori population | | | Offline rough Maori population of mesh block
 | offshore | boolean |  | T/F | | True if mesh block is an offshore mesh block
 
-
 ## scenarios
 
-Stores general information relating to districting scenarios.
+Stores general information relating to districting scenarios. This table is only altered when a user creates a new scenario, or imports a scenario from another user's database file. In this case new records are added, but existing records are never changed.
 
 | Column name   | Type          |  Descriptive name | Valid Values | Index | Description
 | ------------- | ------------- | ----------------- | ------------ | ----- | ----------
-| scenario_id     | string(20)  | Scenario ID |              | PK    | Unique scenario ID
+| scenario_id     | string(20)  | Scenario ID |              | PK    | Unique scenario ID. Based on a truncated UUID string in order to avoid possible duplicates created by users working concurrently on different copies of the database.
 | name     | string(50)  | Scenario Name |              | Unique  | Unique, descriptive name of scenario
 | created | datetime | Created Date/Time |              |         | Timestamp from when scenario was created
 | created_by | string(30) | Created by |                |         | Username for user who created the scenario
 
 ## meshblock_scenarios
 
-Links meshblocks to assigned electorates. Assignment is based on scenarios, where a single meshblock will appear only once per scenario in this table.
+Links meshblocks to assigned electorates. Assignment is based on scenarios, where a single meshblock will appear only once per scenario in this table. This is a non-spatial table.
 
 | Column name   | Type          |  Descriptive name | Valid Values | Index | Description
 | ------------- | ------------- | ----------------- | ------------ | ----- | ----------
@@ -38,11 +37,9 @@ Links meshblocks to assigned electorates. Assignment is based on scenarios, wher
 | general_code | int | General Electorate Code | | | Currently assigned General Electorate to meshblock for scenario
 | maori_code | int | Maori Electorate Code | | | Currently assigned Maori Electorate to meshblock for scenario
 
-
-
 ## electorates
 
-Contains available General and Maori electorates. This is a spatial table, containing MultiPolygon features in EPSG:2193. Geometries and populations are built from dissolved mesh block boundaries and are updated when the scenario changes or meshblocks are redistricted.
+Contains available General and Maori electorates. This is a spatial table, containing MultiPolygon features in EPSG:2193. Geometries and populations are built from dissolved mesh block boundaries and are updated when the scenario changes or affected meshblocks are redistricted.
 
 | Column name   | Type          |  Descriptive name | Valid Values | Index | Description
 | ------------- | ------------- | ----------------- | ------------ | ----- | ----------
@@ -74,7 +71,7 @@ Contains archived mesh block boundaries. This is a spatial table, containing Mul
 
 ## user_log
 
-Contains a log of the history of user interactions with the meshblock districts. 
+Contains a log of the history of user interactions with the meshblock districts. New rows are appended whenever a user redistricts a meshblock whilst using the application.
 
 | Column name   | Type          |  Descriptive name | Valid Values | Index | Description
 | ------------- | ------------- | ----------------- | ------------ | ----- | ----------
