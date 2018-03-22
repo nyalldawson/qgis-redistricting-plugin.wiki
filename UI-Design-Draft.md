@@ -298,6 +298,7 @@ The `Import Master Database` action is used to completely replace the user's cur
 ![Import Database Warning](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/import_database.png)
 
 ### Export Districts
+### Export Districts
 
 The `Export Districts` action will allow users to create a dissolved copy of the current electorate districts (refs F6, F15). Selecting this action will trigger a file save dialog prompting the user to select a file location for the exported districts.
 
