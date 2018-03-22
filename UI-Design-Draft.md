@@ -2,7 +2,7 @@
 
 ## Links
 
-[Plugin requirements](https://github.com/gbyrom/Redistricting-Application-2018-19/wiki/Requirements)
+- [Plugin requirements](https://github.com/linz/qgis-redistricting-plugin/wiki/Requirements)
 
 ## UI Components
 
