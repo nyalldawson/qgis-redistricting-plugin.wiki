@@ -151,8 +151,19 @@ There is no limit on the number of combination of new map views which can be cre
 
 # Redistricting Dock
 
+The `Redistricting Dock` contains a display showing redistricting statistics and other user feedback. It is normally shown docked on the right side of the application window, but can be freely moved and 'undocked', e.g. to allow placement on a secondary monitor if desired.
 
+## Statistics Display
 
+The dock is used most commonly alongside the [Electorate Statistics Tool](#electorate-statistics-tool) to display the population statistics about a selected electorate. After the tool is used to click within an electorate, the dock will display a summary of statistics relating to that electorate:
+
+![Population Stats Offline](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/stats_unknown.png)
+
+These statistics include the current scenario, meshblocks currently assigned to the district, and the district population quota. Initially, only the offline population estimate (based on the inaccurate offline meshblock population counts) is shown in the dock (see image above). This is displayed alongside the variation from the population quota for the electorate. If the quota variation exceeds the +/-5% tolerance a warning will be shown:
+
+![Exceeds quota](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/quota_warning.png)
+
+The dock statistics window includes a link to request the population counts from Statistics NZ, using the secure API.
 
 
 
