@@ -46,7 +46,7 @@ The Redistricting Dock Options Toolbar is shown at the top of the Redistricting 
 
 # Redistricting toolbar
 
-## Redistricting tools
+## Redistricting tools (B1)
 
 The plugin will expose two map tools for performing redistricting operations. Both tools will be available through the floating redistricting toolbar:
 
@@ -139,4 +139,32 @@ Like the Map Theme Switcher, this option allows users to visualise the electorat
 This window is independent from the main map view and can show a different theme (for example, Maori electorates vs General electorates shown in the main view). Additionally, the window can be freely moved or placed anywhere in the QGIS interface, or dragged outside of the window and placed on a secondary monitor.
 
 There is no limit on the number of combination of new map views which can be created by users. New map views created in QGIS can also have independent extent and zoom from the main window, or optionally they can be set to "synchronize" their view and scale with the main map view.
+
+
+
+# Redistricting Dock Options Toolbar
+
+The Redistricting Dock Options Toolbar is shown at the top of the Redistricting Dock, and it contains actions for the less-frequently used operations for the plugin.
+
+## Scenario Control (B2)
+
+The scenario control action in the Redistricting Dock Options Toolbar gives users access to commands relating to switching and creating new scenarios.
+
+![Scenario Control](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/scenario.png)
+
+The active scenario is shown both in the Redistricting Dock title bar, and also prominently displayed within the dock itself:
+
+![Active Scenario Display](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/active_scenario.png)
+
+### Switch to Existing Scenario
+
+Selecting the "Switch to Existing Scenario" action opens a dialog showing all available scenarios. It also includes a search widget for filtering the list.
+
+![Select Current Scenario Dialog](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/select_current_scenario.png)
+
+If the user selects a scenario and clicks OK, the selected scenario will be loaded from the database and made the current scenario for the session. The Map View will update accordingly to reflect the district assignments from the selected scenario.
+
+### Branch to New Scenario
+
+### Import Scenario from Database (B15)
 
