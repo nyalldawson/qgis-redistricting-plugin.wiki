@@ -145,7 +145,7 @@ When either `Electorate` or `Invalid Districts` themes are selected, the map vie
 
 The label will take the general format of (note: exact format may be subject to change):
 
-- Population count. If an accurate Statistics NZ population is already available for the electorate, it will be shown (see [Interaction with Statistics NZ](#interaction-with-statistics-nz)). If no Statistics NZ population is available, instead the population based on the inaccurate offline meshblock populations will be shown. This will be indicated by a `*` suffix shown after the population (e.g. `56786*` for an inaccurate offline population, `58775` for an official Statistics NZ population count)
+- Population count. If an accurate Statistics NZ population is already available for the electorate, it will be shown (see [Interaction with Statistics NZ](#interaction-with-statistics-nz)). If no Statistics NZ population is available, instead the population based on the inaccurate offline meshblock populations will be shown (refs B14). This will be indicated by a `*` suffix shown after the population (e.g. `56786*` for an inaccurate offline population, `58775` for an official Statistics NZ population count)
 - Quota and variance. The quota, and variance from the quota will also be shown, e.g. `Q: 57000, -2%`
 
 ## New Themed Map View (B5, F2, F5)
@@ -176,7 +176,7 @@ After the tool is used to click within an electorate, the dock will display a su
 
 ![Population Stats Offline](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/stats_unknown.png)
 
-These statistics include the current scenario, meshblocks currently assigned to the district, and the district population quota. Initially, only the offline population estimate (based on the inaccurate offline meshblock population counts) is shown in the dock (see image above). This is displayed alongside the variation from the population quota for the electorate. If the quota variation exceeds the +/-5% tolerance a warning will be shown:
+These statistics include the current scenario, meshblocks currently assigned to the district, and the district population quota. Initially, only the offline population estimate (based on the inaccurate offline meshblock population counts) is shown in the dock (see image above) (refs B14). This is displayed alongside the variation from the population quota for the electorate. If the quota variation exceeds the +/-5% tolerance a warning will be shown:
 
 ![Exceeds quota](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/quota_warning.png)
 
