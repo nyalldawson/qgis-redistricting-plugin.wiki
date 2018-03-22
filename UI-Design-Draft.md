@@ -1,5 +1,9 @@
 # LINZ Redistricting Plugin - User Interface Design
 
+## Links
+
+[Plugin requirements](https://github.com/gbyrom/Redistricting-Application-2018-19/wiki/Requirements)
+
 ## UI Components
 
 When activated, the LINZ Redistricting Plugin will add a number of new components to the QGIS window:
