@@ -158,7 +158,7 @@ The active scenario is shown both in the Redistricting Dock title bar, and also 
 
 ### Switch to Existing Scenario
 
-Selecting the "Switch to Existing Scenario" action opens a dialog showing all available scenarios. It also includes a search widget for filtering the list.
+Selecting the `Switch to Existing Scenario` action opens a dialog showing all available scenarios. It also includes a search widget for filtering the list.
 
 ![Select Current Scenario Dialog](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/select_current_scenario.png)
 
@@ -175,4 +175,18 @@ The `Branch to New Scenario` action allows users to create a brand new scenario.
 If the user accepts this dialog, then the current scenario will be copied into a new scenario with the specified name. The new scenario will become the active scenario for the session.
 
 ### Import Scenario from Database (B15)
+
+The `Import Scenario from Database` action allows copying a scenario from another redistricting database file across to the user's redistricting database. It enables different users to work on different scenarios concurrently, and at a later stage import these scenarios back into the master version of the redistricting database (refs B15).
+
+On selecting the action, the user is prompted with an Open File dialog allowing them to select the redistricting database to import from. When the user selects a file, some checks are performed to ensure that the selected file is a valid redistricting database and that it contains scenarios to import.
+
+The user is then presented with a list of scenarios present in the selected database file:
+
+![Choice of Scenarios to Import](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/import_scenario_part1.png)
+
+If the user selects a scenario to import, they will then be prompted for a name to use for the newly imported scenario:
+
+![Name from Imported Scenario](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/import_scenario_part2.png)
+
+Upon accepting this dialog, the scenario will be imported into the user's redistricting database. Unlike the `Branch to New Scenario` action, the user's current scenario will NOT be changed, and the user must manually select `Switch to Existing Scenario` to switch to the newly imported scenario.
 
