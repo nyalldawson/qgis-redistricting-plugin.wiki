@@ -99,6 +99,8 @@ As the cursor is moved over meshblocks and they are temporarily re-assigned, the
 
 The tool operates in the standard "click-click" mode utilised by map tools within QGIS 3.0, where the first left mouse click starts the editing operation for the tool, and a second left-mouse click is required to "lock in" the changes. Clicking the right mouse button, or pressing the ESC key, cancels the operation without making any changes. A left-click will 'accept' this change (pushing the new district assignments into the layer edit buffer).
 
+If any of the affected districts had population counts and projected populations obtained from Statistics NZ stored within the local redistricting database, these counts will be cleared and only the estimated offline populations will be available for these districts until an updated population count is requested (see [Interaction with Statistics NZ](#interaction-with-statistics-nz)).
+
 ### Redistrict Selected Meshblocks
 
 The Redistrict Selected Meshblock tool is a non-interactive redistricting tool, which operates on the currently selected meshblocks only. It is designed to be used alongside the standard QGIS feature selection tools, such as the Select by Rectangle, Select by Value and Select by Expression tools. This allows users to select affected meshblocks using complex criteria, such as selecting by meshblock attributes or spatial relationships, and then redistrict the selection.
@@ -114,6 +116,8 @@ The user is then given a selection of available electorate districts to reassign
 ![Select electorate dialog](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/select_electorate.png)
 
 After accepting a new district, the new district assignment will be pushed into the layer's edit buffer. The changes can be undone and redone until they are committed to the layer permanently.
+
+If any of the affected districts had population counts and projected populations obtained from Statistics NZ stored within the local redistricting database, these counts will be cleared and only the estimated offline populations will be available for these districts until an updated population count is requested (see [Interaction with Statistics NZ](#interaction-with-statistics-nz)).
 
 ## Electorate Statistics Tool
 
@@ -155,7 +159,11 @@ The `Redistricting Dock` contains a display showing redistricting statistics and
 
 ## Statistics Display
 
-The dock is used most commonly alongside the [Electorate Statistics Tool](#electorate-statistics-tool) to display the population statistics about a selected electorate. After the tool is used to click within an electorate, the dock will display a summary of statistics relating to that electorate:
+The dock is used most commonly alongside the [Electorate Statistics Tool](#electorate-statistics-tool) to display the population statistics about a selected electorate.
+
+### Electorate Summary
+
+After the tool is used to click within an electorate, the dock will display a summary of statistics relating to that electorate:
 
 ![Population Stats Offline](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/stats_unknown.png)
 
@@ -163,9 +171,17 @@ These statistics include the current scenario, meshblocks currently assigned to 
 
 ![Exceeds quota](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/quota_warning.png)
 
-The dock statistics window includes a link to request the population counts from Statistics NZ, using the secure API.
+### Interaction with Statistics NZ
 
+The dock statistics window includes a link to request the population counts from Statistics NZ, using the secure API. Clicking this link will trigger a request to the Statistics NZ for accurate population counts. The request occurs in the background, without blocking interaction with the application. Whilst the request is occurring, the population counts will temporarily show an 'updating' notice:
 
+![Updating Population](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/updating.png)
+
+After the request completes, the accurate population count and projected populations will be displayed, alongside their variance from the quota:
+
+![Population Updated](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/updated.png)
+
+The Statistics NZ populations for the electorate will be stored within the redistricting database and used for population labels on the map.
 
 # Redistricting Dock Options Toolbar
 
