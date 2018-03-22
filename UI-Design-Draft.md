@@ -228,6 +228,27 @@ The user is then prompted to enter a name for the new electorate:
 
 If a unique name is entered and the dialog accepted, the new electorate will be added to the redistricting database and will be available to assign to meshblocks via the `Redistrict Selected Meshblocks` tool.
 
+### Database Menu
+
+The `Database` menu contains actions relating to the redistricting database:
+
+![Create New Electorate Menu](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/database.png)
+
+#### Export Database
+
+The `Export Database` action allows users to export their current redistricting database to a file. This exported database can then be used to import scenarios on another workstation (see [Import Scenario from Database (B15)](#import-scenario-from-database--b15)), or to replace user's redistricting databases with this new 'master' database copy.
+
+Selecting `Export Database` gives the user a file save dialog allowing them to choose a filename for the exported database. 
+Upon selecting a filename the database export occurs in a background task, allowing users to continue interacting with the application while the export completes.
+
+The `Export Database` action can also be used to make a backup copy of current redistricting database. (Complete backup handling and storage is not a function of the application and is left to the application operators to perform).
+
+#### Import Master Database
+
+The `Import Master Database` action is used to completely replace the user's current redistricting database with a stored version. Upon selecting the action the user will be prompted to select the master database file. They will then be shown a warning dialog explaining the consequences of this action, and must enter the string 'I ACCEPT' in order to proceed with the import:
+
+![Import Database Warning](https://raw.githubusercontent.com/nyalldawson/qgis-redistricting-plugin/ui_design/documentation/ui_design/images/import_database.png)
+
 ## Plugin Documentation
 
 The `Plugin Documentation` action opens the application's User Documentation in a web browser window (refs B7).
